@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">quanlynhatro</string>
+
+    <string name="enter_login">Nhập Tài khoản</string>
+    <string name="enter_password">Nhập Mật Khẩu</string>
+    <string name="btn_login">Đăng Nhập</string>
+
+    <string name="search_hint">Căn Hộ Cao Cấp</string>
+    <string name="filter_btn_filter">Lọc</string>
+    <string name="filter_btn_verified">Tin xác thực</string>
+    <string name="filter_btn_type">Loại nhà đất</string>
+    <string name="filter_btn_area">Khu vực</string>
+    <string name="filter_btn_price">Mức giá</string>
+
+
+    <string name="label_vip">VIP Kim Cương</string>
+    <string name="sample_title">CHÍNH THỨC MỞ BÁN DỰ ÁN CĂN HỘ CAO CẤP HIYORI</string>
+    <string name="sample_price">5,32 tỷ • 81,9 m²</string>
+    <string name="sample_address">Sơn Trà, Đà Nẵng</string>
+</resources>
